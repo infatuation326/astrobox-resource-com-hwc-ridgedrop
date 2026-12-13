@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "com.hwc.ridgedrop",
+    "restype": "quick_app",
+    "name": "小心跌落",
+    "description": "《小心跌落》是一款专为小米手环打造的像素风横版探险游戏。\n从暮色山口出发，深入危机四伏的地下矿洞。通过左右两键控制矿工移动，判断落差、跨越裂谷、躲避危险，在不断变化的地形中寻找安全的下山路线。\n\n游戏特色\n· 14 种玩法，包含熔岩逃生、黑暗矿洞、百层试炼、随机奇遇等模式。\n· 5 大主题章节，30 个关卡，90 颗星星等待收集。\n· 多种特殊地形，包含冰坡、碎岩、流沙、升降机及隐藏矿洞。\n· 9 套角色外观，5 种随身装备。\n· 支持成就收集、每日挑战、自动存档与断点续玩。\n· 支持画质调整、震动反馈及省电模式。\n\n一步踏空，前功尽弃。你能走多深？",
+    "preview": [
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "infatuation326",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买游戏",
+      "url": "https://afdian.com/item/5c74ad2ef6fa11f188ca525400c8052f",
+      "icon": "globe-hemisphere-east"
+    },
+    {
+      "title": "关于我",
+      "url": "https://aero-studio-a7i.pages.dev/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.hwc.ridgedrop.release.1.0.0.rpk",
+      "versionCode": 19
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.hwc.ridgedrop.release.1.0.0.rpk",
+      "versionCode": 19
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
